@@ -1,0 +1,11 @@
+{
+  "name": "subnet-ninja",
+  "version": "1.0.0",
+  "description": "Calculadora de sub-redes com visão binária, divisão de redes, planejador VLSM e desafios cronometrados com explicação passo a passo. Zero dependências.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "start": "node scripts/serve.js", "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["subnetting", "cidr", "vlsm", "redes", "ipv4", "calculadora", "ccna"]
+}
